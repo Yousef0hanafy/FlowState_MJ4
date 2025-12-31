@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowState</title>
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="shortcut icon" href="Images/clock (1).png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="stop-watch">
+            <div class="mode-switch">
+                <div class="nav-box"></div> <button id="show-stopwatch" class="mode-btn active">Stopwatch</button>
+                <button id="show-timer" class="mode-btn">Timer</button>
+            </div>
+            <h1 id="display-time">00:00:00</h1>
+            <div id="timer-input-container" style="display: none;">
+                <input type="number" id="minutes-input" placeholder="Minutes" min="1">
+            </div>
+            <div class="buttons">
+                <button id="stop-btn"><img src="Images/stop-button.png" alt="stop"></button>
+                <button id="play-btn"><img src="Images/play-button.png" alt="play"></button>
+                <button id="reset-btn"><img src="Images/undo.png" alt="reset"></button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="JS/script.js"></script>
+</body>
+</html>
